@@ -1,0 +1,8 @@
+[package]
+name = "rsproject"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+lib_calc_with_inegration_tests = { path = 'lib_calc_with_inegration_tests' }
+lib_db_with_unit_tests = { path = 'lib_db_with_unit_tests' }
